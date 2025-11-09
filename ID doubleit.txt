@@ -1,0 +1,22 @@
+1. Start
+2. TTTTT → Every person takes $1:
+           Total = 1+1+1+1+1 = 5
+3. DDDDT → First 4 double the offer, 5th takes:
+           Start = 1
+           P1 = D → offer = 2
+           P2 = D → offer = 4
+           P3 = D → offer = 8
+           P4 = D → offer = 16
+           P5 = T → takes 16 → total = 16
+4. TDDDD → Only first takes:
+           P1 = T → takes 1 → total = 1
+           Remaining D’s do nothing → money not counted
+
+5. TDTDT → Alternating:               
+           P1 = T → takes 1 → total = 1
+           P2 = D → offer=2
+           P3 = T → takes 2 → total=3
+           P4 = D → offer=2
+           P5 = T → takes 2 → total=5
+6. T → Only one person takes 1 → total = 1         
+7. Done

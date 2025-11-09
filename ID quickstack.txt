@@ -1,0 +1,12 @@
+1. Start
+2. Combine lists
+    Player: A A B
+    Chest: C A B A
+    Combined: A A B C A B A
+3. Group same items together
+    A appears 4 times → A A A A
+    B appears 2 times → B B
+    C appears 1 time → C 
+   Output:
+      C A A A A B B
+4. Done 
